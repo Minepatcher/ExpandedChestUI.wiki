@@ -1,8 +1,8 @@
 # How to mod with Expanded Chest UI
 For those that wish to use this mod to create their own chests. Add the following code to your dependencies in your _`manifest.json`_ file.
 ```json
-"ck.modding.corelib": "https://github.com/CoreKeeperMods/CoreLib.git?path=/Assets/CoreLibPackage#4.0.2",
-"ck.modding.expanded-chest-ui": "https://github.com/Minepatcher/ExpandedChestUI.git?path=/Assets/ExpandedChestUIPackage#1.0.0"
+"ck.modding.corelib": "https://github.com/CoreKeeperMods/CoreLib.git?path=/Assets/Package#5.0.1",
+"ck.modding.expanded-chest-ui": "https://github.com/Minepatcher/ExpandedChestUI.git?path=/Assets/ExpandedChestUIPackage#1.2.1"
 ```
 
 > **Warning:** This mod now requires CoreLib for modding, but is not required to be added as a dependency.
